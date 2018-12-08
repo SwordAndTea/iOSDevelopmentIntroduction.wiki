@@ -33,4 +33,6 @@ label.frame = CGRect(x: 0, y: 0, width: 150, height: 40)
 
 The four value determines the position and size in this way:
 
-The coordinate in the screen is like this
+The coordinate in the screen is like this:
+
+![screen coordinate](https://github.com/SwordAndTea/iOSDevelopmentIntroduction/blob/master/screenshot/ScreenCoordinate.png)
