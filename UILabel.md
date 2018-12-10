@@ -95,3 +95,11 @@ label.numberOfLines = 0;
 label.text = "much much much much text"
 label.numberOfLines = 0
 ```
+## Add the label to the ViewController's view
+```
+//in objective-c
+[self.view addSubview: label];
+
+//in swift
+self.view.addSubview(label)
+```
